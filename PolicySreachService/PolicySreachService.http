@@ -1,0 +1,6 @@
+@PolicySreachService_HostAddress = http://localhost:5183
+
+GET {{PolicySreachService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
