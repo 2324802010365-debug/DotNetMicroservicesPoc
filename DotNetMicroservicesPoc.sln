@@ -33,6 +33,61 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolicySreachService.Api", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolicySreachService.Test", "PolicySreachService.Test\PolicySreachService.Test.csproj", "{9708FF3F-DDBB-467D-BA72-C48B9575A112}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "eureka-server", "eureka-server", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\eureka-server\build.gradle = ..\..\eureka-server\build.gradle
+		..\..\eureka-server\Dockerfile = ..\..\eureka-server\Dockerfile
+		..\..\eureka-server\gradlew = ..\..\eureka-server\gradlew
+		..\..\eureka-server\gradlew.bat = ..\..\eureka-server\gradlew.bat
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "postgres", "postgres", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\postgres\createdatabases.sql = ..\..\postgres\createdatabases.sql
+		..\..\postgres\Dockerfile = ..\..\postgres\Dockerfile
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\scripts\app-build.sh = ..\..\scripts\app-build.sh
+		..\..\scripts\app-down.sh = ..\..\scripts\app-down.sh
+		..\..\scripts\app-logs.sh = ..\..\scripts\app-logs.sh
+		..\..\scripts\app-run.sh = ..\..\scripts\app-run.sh
+		..\..\scripts\app.yml = ..\..\scripts\app.yml
+		..\..\scripts\build-without-tests.bat = ..\..\scripts\build-without-tests.bat
+		..\..\scripts\build-without-tests.sh = ..\..\scripts\build-without-tests.sh
+		..\..\scripts\build.bat = ..\..\scripts\build.bat
+		..\..\scripts\build.sh = ..\..\scripts\build.sh
+		..\..\scripts\infra-build.sh = ..\..\scripts\infra-build.sh
+		..\..\scripts\infra-down.sh = ..\..\scripts\infra-down.sh
+		..\..\scripts\infra-logs.sh = ..\..\scripts\infra-logs.sh
+		..\..\scripts\infra-run.sh = ..\..\scripts\infra-run.sh
+		..\..\scripts\infra.yml = ..\..\scripts\infra.yml
+		..\..\scripts\rabbitmq-isolated.conf = ..\..\scripts\rabbitmq-isolated.conf
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BlazorWasmClient", "BlazorWasmClient", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\BlazorWasmClient\App.razor = ..\..\BlazorWasmClient\App.razor
+		..\..\BlazorWasmClient\BlazorWasmClient.csproj = ..\..\BlazorWasmClient\BlazorWasmClient.csproj
+		..\..\BlazorWasmClient\GlobalUsings.cs = ..\..\BlazorWasmClient\GlobalUsings.cs
+		..\..\BlazorWasmClient\Program.cs = ..\..\BlazorWasmClient\Program.cs
+		..\..\BlazorWasmClient\_Imports.razor = ..\..\BlazorWasmClient\_Imports.razor
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AgentPortalApiGateway", "AgentPortalApiGateway", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\AgentPortalApiGateway\AgentPortalApiGateway.csproj = ..\..\AgentPortalApiGateway\AgentPortalApiGateway.csproj
+		..\..\AgentPortalApiGateway\AppSettings.cs = ..\..\AgentPortalApiGateway\AppSettings.cs
+		..\..\AgentPortalApiGateway\appsettings.Development.json = ..\..\AgentPortalApiGateway\appsettings.Development.json
+		..\..\AgentPortalApiGateway\appsettings.docker.json = ..\..\AgentPortalApiGateway\appsettings.docker.json
+		..\..\AgentPortalApiGateway\appsettings.json = ..\..\AgentPortalApiGateway\appsettings.json
+		..\..\AgentPortalApiGateway\Dockerfile = ..\..\AgentPortalApiGateway\Dockerfile
+		..\..\AgentPortalApiGateway\ocelot.docker.json = ..\..\AgentPortalApiGateway\ocelot.docker.json
+		..\..\AgentPortalApiGateway\ocelot.json = ..\..\AgentPortalApiGateway\ocelot.json
+		..\..\AgentPortalApiGateway\Program.cs = ..\..\AgentPortalApiGateway\Program.cs
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
